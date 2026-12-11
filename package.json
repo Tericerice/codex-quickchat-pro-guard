@@ -11,6 +11,6 @@
     "test": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File ./tests/Run-Tests.ps1"
   },
   "devDependencies": {
-    "@electron/asar": "4.2.1"
+    "@electron/asar": "4.3.4"
   }
 }
